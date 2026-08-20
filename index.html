@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balakrishnan S | Portfolio</title>
+    <meta name="description" content="Portfolio of Balakrishnan S, an Information Technology student and developer.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <canvas id="bg-canvas"></canvas>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">BALAKRISHNAN <span>.S</span></a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#education" class="nav-link">Resume</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="subtitle">Hello, I'm</span>
+                    <h1 class="title">BALAKRISHNAN <span class="highlight"></span></h1>
+                    <p class="description">
+                        Final-year B.Tech Information Technology student with a strong foundation in Java, Web Development, Problem-Solving, and Software Engineering.
+                    </p>
+                    <div class="hero-btns">
+                        <a href="#projects" class="btn btn-primary">My Projects</a>
+                        <a href="resume.html" target="_blank" class="btn btn-outline"><i class="fas fa-file-alt"></i> View Resume</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <div class="blob"></div>
+                        <img src="profile.jpg" alt="Balakrishnan S" class="profile-img">
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-down">
+                <a href="#about"><i class="fas fa-arrow-down"></i></a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about">
+            <div class="container">
+                <h2 class="section-title">About <span>Me</span></h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Final-Year Information Technology Student</h3>
+                        <p>
+                            Final-year B.Tech Information Technology student at Manakula Vinayagar Institute of Technology with a strong foundation in Java, web development, problem-solving, and software engineering.
+                        </p>
+                        <p>
+                            Hands-on experience developing web applications, IoT-integrated architectures, and AI-driven monitoring systems through academic projects and internships. Seeking an entry-level Software Developer, Frontend Developer, or Full-Stack Developer position to apply technical skills and contribute to scalable software solutions.
+                        </p>
+                        <div class="location-info">
+                            <i class="fas fa-map-marker-alt"></i> Tiruvannamalai, India
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects">
+            <div class="container">
+                <h2 class="section-title">My <span>Projects</span></h2>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="img_student_info.jpg" alt="Student Information System">
+                            <div class="project-overlay">
+                                <span class="icon-link"><i class="fas fa-user-graduate"></i></span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Student Information System</h3>
+                            <p>Engineered a web-based student management application integrating secure login authentication, automated attendance tracking, and academic record management with SQL relational database schemas.</p>
+                            <div class="tags">
+                                <span>Java</span>
+                                <span>SQL</span>
+                                <span>HTML/CSS/JS</span>
+                                <span>Web App</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="img_predictive_maintenance.jpg" alt="AI-Driven Predictive Maintenance System">
+                            <div class="project-overlay">
+                                <span class="icon-link"><i class="fas fa-brain"></i></span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>AI-Driven Predictive Maintenance System</h3>
+                            <p>Developed an intelligent monitoring system processing real-time sensor streams to detect operational anomalies, forecast equipment failures, and trigger automated early maintenance alerts.</p>
+                            <div class="tags">
+                                <span>AI</span>
+                                <span>IoT Stream</span>
+                                <span>Health Monitoring</span>
+                                <span>Alerts</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="img_queue_management.jpg" alt="Smart Queue Management System">
+                            <div class="project-overlay">
+                                <span class="icon-link"><i class="fas fa-hospital-user"></i></span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Smart Queue Management for OP Services</h3>
+                            <p>Designed an intelligent healthcare queue management platform to streamline Outpatient (OP) workflows, estimate dynamic wait times, and integrate automated appointment scheduling.</p>
+                            <div class="tags">
+                                <span>Healthcare</span>
+                                <span>Queue Management</span>
+                                <span>Dynamic Tracking</span>
+                                <span>Workflow AI</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Experience Section -->
+        <section id="education" class="section education">
+            <div class="container">
+                <div class="section-header" style="text-align: center; margin-bottom: 60px;">
+                    <h2 class="section-title" style="margin-bottom: 20px;">Resume <span>& Journey</span></h2>
+                    <a href="resume.html" target="_blank" class="btn btn-primary"><i class="fas fa-file-alt"></i>
+                        View Full Resume</a>
+                </div>
+
+                <div class="resume-grid"
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                    <!-- Education Column -->
+                    <div class="resume-column">
+                        <h3 style="margin-bottom: 25px; border-left: 4px solid var(--primary-color); padding-left: 15px;">
+                            <i class="fas fa-graduation-cap"></i> Education</h3>
+
+                        <div class="resume-item"
+                            style="background: var(--background-light); padding: 25px; border-radius: 15px; margin-bottom: 25px; border: 1px solid rgba(255,255,255,0.05);">
+                            <span class="year"
+                                style="color: var(--primary-color); font-weight: 700; display: block; margin-bottom: 10px;">2023 – 2027</span>
+                            <h4 style="font-size: 1.2rem; margin-bottom: 5px;">B.Tech in Information Technology</h4>
+                            <p style="color: var(--text-gray); font-style: italic; margin-bottom: 8px;">Manakula Vinayagar Institute of Technology</p>
+                            <span style="display: inline-block; background: rgba(0, 229, 255, 0.1); color: var(--primary-color); padding: 4px 10px; border-radius: 12px; font-size: 0.85rem; font-weight: 600;">CGPA: 7.56 / 10 (Final Year)</span>
+                        </div>
+
+                        <div class="resume-item"
+                            style="background: var(--background-light); padding: 25px; border-radius: 15px; margin-bottom: 25px; border: 1px solid rgba(255,255,255,0.05);">
+                            <span class="year"
+                                style="color: var(--primary-color); font-weight: 700; display: block; margin-bottom: 10px;">2023</span>
+                            <h4 style="font-size: 1.2rem; margin-bottom: 5px;">Class 12 (HSC)</h4>
+                            <p style="color: var(--text-gray); font-style: italic; margin-bottom: 8px;">SKV Higher Secondary School</p>
+                            <span style="display: inline-block; background: rgba(0, 229, 255, 0.1); color: var(--primary-color); padding: 4px 10px; border-radius: 12px; font-size: 0.85rem; font-weight: 600;">Percentage: 61%</span>
+                        </div>
+                    </div>
+
+                    <!-- Internship & Training Column -->
+                    <div class="resume-column">
+                        <h3 style="margin-bottom: 25px; border-left: 4px solid var(--primary-color); padding-left: 15px;">
+                            <i class="fas fa-briefcase"></i> Internships</h3>
+
+                        <div class="resume-item"
+                            style="background: var(--background-light); padding: 25px; border-radius: 15px; margin-bottom: 25px; border: 1px solid rgba(255,255,255,0.05);">
+                            <span class="year"
+                                style="color: var(--primary-color); font-weight: 700; display: block; margin-bottom: 10px;">August 2025 – September 2025</span>
+                            <h4 style="font-size: 1.2rem; margin-bottom: 5px;">Front-End Web Development Intern</h4>
+                            <p style="color: var(--text-gray); font-style: italic; margin-bottom: 8px;">AICTE</p>
+                            <p style="color: var(--text-gray); font-size: 0.9rem;">Built responsive layouts using HTML5, CSS3 & JavaScript. Implemented cross-browser UI components adhering to modern frontend standards.</p>
+                        </div>
+
+                        <div class="resume-item"
+                            style="background: var(--background-light); padding: 25px; border-radius: 15px; margin-bottom: 25px; border: 1px solid rgba(255,255,255,0.05);">
+                            <span class="year"
+                                style="color: var(--primary-color); font-weight: 700; display: block; margin-bottom: 10px;">November 2024 – December 2024</span>
+                            <h4 style="font-size: 1.2rem; margin-bottom: 5px;">IoT Development Intern</h4>
+                            <p style="color: var(--text-gray); font-style: italic; margin-bottom: 8px;">VEI Technologies</p>
+                            <p style="color: var(--text-gray); font-size: 0.9rem;">Hands-on experience in IoT system architecture, sensor interfacing, Arduino IDE, and real-time sensor data streaming.</p>
+                        </div>
+                    </div>
+
+                    <!-- Achievements Column -->
+                    <div class="resume-column">
+                        <h3 style="margin-bottom: 25px; border-left: 4px solid var(--primary-color); padding-left: 15px;">
+                            <i class="fas fa-award"></i> Achievements</h3>
+
+                        <div class="resume-item"
+                            style="background: var(--background-light); padding: 25px; border-radius: 15px; margin-bottom: 25px; border: 1px solid rgba(255,255,255,0.05);">
+                            <i class="fas fa-trophy"
+                                style="color: #FFD700; font-size: 1.5rem; margin-bottom: 15px;"></i>
+                            <h4 style="font-size: 1.2rem; margin-bottom: 5px;">3rd Prize - Hackathon</h4>
+                            <p style="color: var(--text-gray); font-size: 0.9rem;">Won 3rd Prize in a 24-Hour Hackathon at Arunai Engineering College.</p>
+                        </div>
+
+                        <div class="resume-item"
+                            style="background: var(--background-light); padding: 25px; border-radius: 15px; margin-bottom: 25px; border: 1px solid rgba(255,255,255,0.05);">
+                            <i class="fas fa-certificate"
+                                style="color: #00BFFF; font-size: 1.5rem; margin-bottom: 15px;"></i>
+                            <h4 style="font-size: 1.2rem; margin-bottom: 5px;">Full Stack Web Dev Certification</h4>
+                            <p style="color: var(--text-gray); font-size: 0.9rem;">Value Added Course Certification (HTML, CSS, JavaScript).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills">
+            <div class="container">
+                <h2 class="section-title">My <span>Skills</span></h2>
+                <div class="skills-wrapper">
+                    <div class="skill-card">
+                        <i class="fab fa-java"></i>
+                        <h3>Java</h3>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-html5"></i>
+                        <h3>HTML</h3>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-css3-alt"></i>
+                        <h3>CSS</h3>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-js"></i>
+                        <h3>JavaScript</h3>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-database"></i>
+                        <h3>SQL</h3>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-leaf"></i>
+                        <h3>MongoDB</h3>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-microchip"></i>
+                        <h3>Arduino IDE</h3>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-code"></i>
+                        <h3>VS Code</h3>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-github"></i>
+                        <h3>GitHub</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+                <div style="margin-top: 50px; text-align: center;">
+                    <h3 style="margin-bottom: 20px; font-size: 1.5rem;">Languages</h3>
+                    <div class="tags" style="justify-content: center;">
+                        <span style="font-size: 1rem; padding: 10px 20px;">English</span>
+                        <span style="font-size: 1rem; padding: 10px 20px;">Tamil</span>
+                        <span style="font-size: 1rem; padding: 10px 20px;">Telugu</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <h2 class="section-title">Contact <span>Me</span></h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p><a href="mailto:balakrishnan206k@gmail.com">balakrishnan206k@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p><a href="tel:+918637660659">+91 8637660659</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Thiruvannamalai</p>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://github.com/BalaKrishnan02" target="_blank"><i
+                                    class="fab fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/bala-krishnan-23b539293/" target="_blank"><i
+                                    class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <form action="https://formsubmit.co/ajax/balakrishnan206k@gmail.com" method="POST" class="contact-form" id="contact-form">
+                        <!-- Direct Email Endpoint: balakrishnan206k@gmail.com -->
+                        <input type="hidden" name="_subject" value="New Portfolio Message from Balakrishnan S Portfolio">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_template" value="table">
+                        <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            <span class="error-msg" id="name-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                            <span class="error-msg" id="email-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                            <span class="error-msg" id="message-error"></span>
+                        </div>
+                        
+                        <div id="form-status" class="form-status"></div>
+
+                        <button type="submit" id="submit-btn" class="btn btn-primary">
+                            <span class="btn-text">Send Message</span>
+                            <span class="btn-spinner" style="display: none;"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Balakrishnan S. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

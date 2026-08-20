@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Balakrishnan S</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #00e5ff;
+            --background-dark: #050510;
+            --card-bg: #0b0b1a;
+            --text-white: #f8fafc;
+            --text-gray: #aab2c0;
+            --accent-blue: #38bdf8;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--background-dark);
+            color: var(--text-white);
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .resume-container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 45px 50px;
+            border-radius: 12px;
+            box-shadow: 0 0 30px rgba(0, 229, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 2px solid rgba(0, 229, 255, 0.3);
+            padding-bottom: 25px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: var(--text-white);
+            letter-spacing: 1.5px;
+            margin: 0 0 8px 0;
+            font-size: 2.4rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 12px;
+            font-size: 0.95rem;
+            color: var(--text-gray);
+        }
+
+        .contact-info a {
+            color: var(--accent-blue);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: color 0.2s;
+        }
+
+        .contact-info a:hover {
+            color: var(--primary-color);
+            text-decoration: underline;
+        }
+
+        .separator {
+            color: rgba(255, 255, 255, 0.3);
+        }
+
+        .section {
+            margin-bottom: 32px;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+            padding-bottom: 8px;
+            margin-bottom: 18px;
+            text-transform: uppercase;
+            font-size: 1.15rem;
+            letter-spacing: 1.2px;
+            font-weight: 700;
+        }
+
+        .summary-text {
+            color: #d1d5db;
+            font-size: 0.98rem;
+            line-height: 1.65;
+            margin: 0;
+        }
+
+        .item {
+            margin-bottom: 22px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .item h3 {
+            margin: 0 0 4px 0;
+            font-size: 1.1rem;
+            color: var(--text-white);
+            font-weight: 600;
+        }
+
+        .date {
+            color: var(--primary-color);
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .subtitle {
+            color: var(--text-gray);
+            font-style: italic;
+            font-size: 0.95rem;
+            margin-bottom: 8px;
+        }
+
+        .bullet-list {
+            margin: 8px 0 0 0;
+            padding-left: 20px;
+            color: #d1d5db;
+            font-size: 0.95rem;
+        }
+
+        .bullet-list li {
+            margin-bottom: 6px;
+            line-height: 1.55;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+        }
+
+        .skill-category {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 12px 16px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .skill-category strong {
+            color: var(--primary-color);
+            display: block;
+            margin-bottom: 4px;
+            font-size: 0.95rem;
+        }
+
+        .skill-category span {
+            color: var(--text-white);
+            font-size: 0.92rem;
+        }
+
+        .print-btn {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            width: fit-content;
+            margin: 35px auto 0;
+            background: var(--primary-color);
+            color: var(--background-dark);
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 700;
+            box-shadow: 0 4px 15px rgba(0, 229, 255, 0.3);
+            transition: all 0.25s ease;
+            cursor: pointer;
+            border: none;
+        }
+
+        .print-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 229, 255, 0.5);
+        }
+
+        @media print {
+            body {
+                background: white;
+                color: #111;
+                padding: 0;
+            }
+
+            .resume-container {
+                box-shadow: none;
+                background: white;
+                padding: 0;
+                border: none;
+                max-width: 100%;
+            }
+
+            .print-btn {
+                display: none;
+            }
+
+            h1 {
+                color: #111;
+            }
+
+            h2 {
+                color: #004b6e;
+                border-bottom-color: #ccc;
+            }
+
+            .date, .contact-info a, .skill-category strong {
+                color: #005f87;
+            }
+
+            .subtitle, .contact-info, .bullet-list, .summary-text, .skill-category span {
+                color: #333;
+            }
+
+            .skill-category {
+                background: #f4f6f8;
+                border-color: #ddd;
+            }
+
+            .separator {
+                color: #888;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="resume-container">
+        <!-- Header & Contact Info -->
+        <header class="header">
+            <h1>BALAKRISHNAN S</h1>
+            <div class="contact-info">
+                <span><i class="fas fa-map-marker-alt"></i> Tiruvannamalai, India</span>
+                <span class="separator">|</span>
+                <a href="tel:+918637660659"><i class="fas fa-phone"></i> +91 8637660659</a>
+                <span class="separator">|</span>
+                <a href="mailto:balakrishnan206k@gmail.com"><i class="fas fa-envelope"></i> balakrishnan206k@gmail.com</a>
+                <span class="separator">|</span>
+                <a href="https://www.linkedin.com/in/bala-krishnan-23b539293/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <span class="separator">|</span>
+                <a href="https://github.com/BalaKrishnan02" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+        </header>
+
+        <!-- Professional Summary -->
+        <section class="section">
+            <h2>Professional Summary</h2>
+            <p class="summary-text">
+                Final-year B.Tech Information Technology student with a strong foundation in Java, web development, problem-solving, and software engineering. Hands-on experience developing web applications, IoT-integrated architectures, and AI-driven monitoring systems through academic projects and internships. Seeking an entry-level Software Developer, Frontend Developer, or Full-Stack Developer position to apply technical skills and contribute to scalable software solutions.
+            </p>
+        </section>
+
+        <!-- Education -->
+        <section class="section">
+            <h2>Education</h2>
+            <div class="item">
+                <div class="item-header">
+                    <h3>Bachelor of Technology, Information Technology (Final Year)</h3>
+                    <span class="date">2023 – 2027</span>
+                </div>
+                <div class="subtitle">Manakula Vinayagar Institute of Technology | CGPA: 7.56 / 10</div>
+            </div>
+            <div class="item">
+                <div class="item-header">
+                    <h3>Class 12 (HSC)</h3>
+                    <span class="date">2023</span>
+                </div>
+                <div class="subtitle">SKV Higher Secondary School | Percentage: 61%</div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="section">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <strong>Programming Languages</strong>
+                    <span>Java</span>
+                </div>
+                <div class="skill-category">
+                    <strong>Frontend Technologies</strong>
+                    <span>HTML, CSS, JavaScript</span>
+                </div>
+                <div class="skill-category">
+                    <strong>Databases</strong>
+                    <span>SQL, MongoDB</span>
+                </div>
+                <div class="skill-category">
+                    <strong>Tools</strong>
+                    <span>Arduino IDE, VS Code, GitHub</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="section">
+            <h2>Projects</h2>
+            <div class="item">
+                <div class="item-header">
+                    <h3>Student Information System</h3>
+                </div>
+                <ul class="bullet-list">
+                    <li>Engineered a web-based student management application integrating secure login authentication, automated attendance tracking, and academic record management.</li>
+                    <li>Designed relational database schemas in SQL and responsive interfaces to improve administrative efficiency and data accuracy.</li>
+                </ul>
+            </div>
+            <div class="item">
+                <div class="item-header">
+                    <h3>AI-Driven Predictive Maintenance System using Health Monitoring</h3>
+                </div>
+                <ul class="bullet-list">
+                    <li>Developed an intelligent monitoring system that processes real-time sensor streams to detect operational anomalies and forecast equipment failures.</li>
+                    <li>Implemented automated early maintenance alert mechanisms to reduce machine downtime and optimize industrial productivity.</li>
+                </ul>
+            </div>
+            <div class="item">
+                <div class="item-header">
+                    <h3>Smart Queue Management System for Outpatient (OP) Services</h3>
+                </div>
+                <ul class="bullet-list">
+                    <li>Designed an intelligent healthcare queue management platform to streamline Outpatient (OP) workflows and estimate dynamic wait times.</li>
+                    <li>Integrated automated appointment scheduling and patient queue tracking to enhance overall hospital operations.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Internship & Training -->
+        <section class="section">
+            <h2>Internship & Training</h2>
+            <div class="item">
+                <div class="item-header">
+                    <h3>AICTE | Front-End Web Development Intern</h3>
+                    <span class="date">August 2025 – September 2025</span>
+                </div>
+                <ul class="bullet-list">
+                    <li>Built responsive, user-friendly web layouts using HTML5, CSS3, and modern JavaScript fundamentals.</li>
+                    <li>Implemented cross-browser compatible UI components adhering to modern frontend development standards.</li>
+                </ul>
+            </div>
+            <div class="item">
+                <div class="item-header">
+                    <h3>VEI Technologies | IoT Development Intern</h3>
+                    <span class="date">November 2024 – December 2024</span>
+                </div>
+                <ul class="bullet-list">
+                    <li>Gained hands-on experience in IoT system architecture, sensor interfacing, and microcontrollers using Arduino IDE.</li>
+                    <li>Assisted in configuring communication protocols and real-time sensor data streaming for embedded device applications.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Certification & Achievements -->
+        <section class="section">
+            <h2>Certification & Achievements</h2>
+            <ul class="bullet-list">
+                <li>Won 3rd Prize in a 24-Hour Hackathon at Arunai Engineering College.</li>
+                <li>Full Stack Web Development Certification – Value Added Course (HTML, CSS, JavaScript).</li>
+            </ul>
+        </section>
+
+        <!-- Print Button -->
+        <button onclick="window.print()" class="print-btn"><i class="fas fa-print"></i> Print / Save as PDF</button>
+    </div>
+</body>
+
+</html>
